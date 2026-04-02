@@ -1,0 +1,25 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="Хранилище PopovaZachetModelContainer" CdmEntityContainer="PopovaZachetEntities">
+    <EntitySetMapping Name="Equipment">
+      <EntityTypeMapping TypeName="PopovaZachetModel.Equipment">
+        <MappingFragment StoreEntitySet="Equipment">
+          <ScalarProperty Name="IDEquipment" ColumnName="IDEquipment" />
+          <ScalarProperty Name="IDResponsible" ColumnName="IDResponsible" />
+          <ScalarProperty Name="Name" ColumnName="Name" />
+          <ScalarProperty Name="Count" ColumnName="Count" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Responsible">
+      <EntityTypeMapping TypeName="PopovaZachetModel.Responsible">
+        <MappingFragment StoreEntitySet="Responsible">
+          <ScalarProperty Name="IDResponsible" ColumnName="IDResponsible" />
+          <ScalarProperty Name="FIO" ColumnName="FIO" />
+          <ScalarProperty Name="Age" ColumnName="Age" />
+          <ScalarProperty Name="Post" ColumnName="Post" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
